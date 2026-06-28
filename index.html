@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NYDI Books Admin</title>
+  <style>
+    :root { --ink:#1a2b3c; --muted:#5b6b7b; --line:#e3e8ee; --accent:#0b6e99; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+           color:var(--ink); line-height:1.6; background:#f7f9fb; }
+    .wrap { max-width:720px; margin:0 auto; padding:48px 24px 64px; }
+    header { border-bottom:1px solid var(--line); padding-bottom:24px; margin-bottom:32px; }
+    h1 { font-size:1.6rem; margin:0 0 6px; }
+    .tag { color:var(--muted); font-size:.95rem; }
+    h2 { font-size:1.15rem; margin:32px 0 8px; }
+    p { margin:0 0 14px; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:24px; }
+    .muted { color:var(--muted); font-size:.9rem; }
+    a { color:var(--accent); }
+    footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--line); font-size:.85rem; color:var(--muted); }
+    nav a { margin-right:18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>NYDI Books Admin</h1>
+      <div class="tag">An internal accounting-administration tool for New York Dental Implants</div>
+    </header>
+
+    <div class="card">
+      <h2>What this is</h2>
+      <p>
+        <strong>NYDI Books Admin</strong> is a private, internal application used solely by
+        <strong>New York Dental Implants</strong> (NYDI), a single dental practice in
+        Canandaigua, New York. It connects to NYDI's own QuickBooks&nbsp;Online company through
+        Intuit's official API to help administrative staff read and correct NYDI's own
+        accounting records &mdash; for example, fixing customer-name typos, filling in missing
+        contact details, and reconciling payment records across NYDI's systems.
+      </p>
+      <p>
+        This application is <strong>not a commercial product</strong>. It is not offered to the
+        public, has no end users outside NYDI's own staff, and connects to no company other than
+        NYDI's own. There is nothing here for an outside visitor to sign up for or use.
+      </p>
+
+      <h2>Connecting</h2>
+      <p>
+        Authorization is performed by an NYDI company administrator through Intuit's standard
+        OAuth&nbsp;2.0 consent flow. Only an NYDI master/company administrator can grant the
+        connection.
+      </p>
+
+      <h2>Disconnecting</h2>
+      <p>
+        Access can be revoked at any time from within QuickBooks&nbsp;Online (Settings &rarr;
+        Apps &rarr; Disconnect) or by contacting us. See our
+        <a href="./disconnect.html">disconnect page</a> for details.
+      </p>
+    </div>
+
+    <nav style="margin-top:28px;">
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./eula.html">End-User License Agreement</a>
+      <a href="./disconnect.html">Disconnect</a>
+    </nav>
+
+    <footer>
+      New York Dental Implants &middot; Canandaigua, NY &middot;
+      <a href="mailto:drcharles@nydentalimplants.com">drcharles@nydentalimplants.com</a>
+    </footer>
+  </div>
+</body>
+</html>
